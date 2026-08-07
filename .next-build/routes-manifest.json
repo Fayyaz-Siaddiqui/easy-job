@@ -1,0 +1,338 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    },
+    {
+      "source": "/index-2",
+      "destination": "/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/index-2(?:/)?$"
+    },
+    {
+      "source": "/index-3",
+      "destination": "/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/index-3(?:/)?$"
+    },
+    {
+      "source": "/index-onepage",
+      "destination": "/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/index-onepage(?:/)?$"
+    },
+    {
+      "source": "/blog-grid",
+      "destination": "/blog",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog-grid(?:/)?$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/blog/category/[category]",
+      "regex": "^/blog/category/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPcategory": "nxtPcategory"
+      },
+      "namedRegex": "^/blog/category/(?<nxtPcategory>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/about",
+      "regex": "^/about(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about(?:/)?$"
+    },
+    {
+      "page": "/apply-now",
+      "regex": "^/apply\\-now(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/apply\\-now(?:/)?$"
+    },
+    {
+      "page": "/blog",
+      "regex": "^/blog(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog(?:/)?$"
+    },
+    {
+      "page": "/blog/5-effective-ways-to-hire-more-workers",
+      "regex": "^/blog/5\\-effective\\-ways\\-to\\-hire\\-more\\-workers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/5\\-effective\\-ways\\-to\\-hire\\-more\\-workers(?:/)?$"
+    },
+    {
+      "page": "/blog/does-my-business-need-a-director-of-training",
+      "regex": "^/blog/does\\-my\\-business\\-need\\-a\\-director\\-of\\-training(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/does\\-my\\-business\\-need\\-a\\-director\\-of\\-training(?:/)?$"
+    },
+    {
+      "page": "/blog/everything-about-performance-appraisals",
+      "regex": "^/blog/everything\\-about\\-performance\\-appraisals(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/everything\\-about\\-performance\\-appraisals(?:/)?$"
+    },
+    {
+      "page": "/blog/recognizing-our-award-winning-team",
+      "regex": "^/blog/recognizing\\-our\\-award\\-winning\\-team(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/recognizing\\-our\\-award\\-winning\\-team(?:/)?$"
+    },
+    {
+      "page": "/blog/top-10-questions-every-interviewer-must-ask",
+      "regex": "^/blog/top\\-10\\-questions\\-every\\-interviewer\\-must\\-ask(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/top\\-10\\-questions\\-every\\-interviewer\\-must\\-ask(?:/)?$"
+    },
+    {
+      "page": "/blog/what-are-the-2020-staffing-trends-in-usa",
+      "regex": "^/blog/what\\-are\\-the\\-2020\\-staffing\\-trends\\-in\\-usa(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/what\\-are\\-the\\-2020\\-staffing\\-trends\\-in\\-usa(?:/)?$"
+    },
+    {
+      "page": "/blog/what-is-the-career-path-to-becoming-an-hr",
+      "regex": "^/blog/what\\-is\\-the\\-career\\-path\\-to\\-becoming\\-an\\-hr(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/what\\-is\\-the\\-career\\-path\\-to\\-becoming\\-an\\-hr(?:/)?$"
+    },
+    {
+      "page": "/blog/why-paying-a-fair-salary-is-more-important",
+      "regex": "^/blog/why\\-paying\\-a\\-fair\\-salary\\-is\\-more\\-important(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/why\\-paying\\-a\\-fair\\-salary\\-is\\-more\\-important(?:/)?$"
+    },
+    {
+      "page": "/blog-details",
+      "regex": "^/blog\\-details(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog\\-details(?:/)?$"
+    },
+    {
+      "page": "/blog-grid",
+      "regex": "^/blog\\-grid(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog\\-grid(?:/)?$"
+    },
+    {
+      "page": "/blog-list",
+      "regex": "^/blog\\-list(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog\\-list(?:/)?$"
+    },
+    {
+      "page": "/contact",
+      "regex": "^/contact(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/contact(?:/)?$"
+    },
+    {
+      "page": "/contract-hire",
+      "regex": "^/contract\\-hire(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/contract\\-hire(?:/)?$"
+    },
+    {
+      "page": "/direct-hire",
+      "regex": "^/direct\\-hire(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/direct\\-hire(?:/)?$"
+    },
+    {
+      "page": "/error",
+      "regex": "^/error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/error(?:/)?$"
+    },
+    {
+      "page": "/executive-search",
+      "regex": "^/executive\\-search(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/executive\\-search(?:/)?$"
+    },
+    {
+      "page": "/faq",
+      "regex": "^/faq(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/faq(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/index-2",
+      "regex": "^/index\\-2(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/index\\-2(?:/)?$"
+    },
+    {
+      "page": "/index-3",
+      "regex": "^/index\\-3(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/index\\-3(?:/)?$"
+    },
+    {
+      "page": "/index-onepage",
+      "regex": "^/index\\-onepage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/index\\-onepage(?:/)?$"
+    },
+    {
+      "page": "/job-details",
+      "regex": "^/job\\-details(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/job\\-details(?:/)?$"
+    },
+    {
+      "page": "/job-openings",
+      "regex": "^/job\\-openings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/job\\-openings(?:/)?$"
+    },
+    {
+      "page": "/overview",
+      "regex": "^/overview(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/overview(?:/)?$"
+    },
+    {
+      "page": "/overview_two",
+      "regex": "^/overview_two(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/overview_two(?:/)?$"
+    },
+    {
+      "page": "/payrolling",
+      "regex": "^/payrolling(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/payrolling(?:/)?$"
+    },
+    {
+      "page": "/place-job",
+      "regex": "^/place\\-job(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/place\\-job(?:/)?$"
+    },
+    {
+      "page": "/portfolio-1",
+      "regex": "^/portfolio\\-1(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/portfolio\\-1(?:/)?$"
+    },
+    {
+      "page": "/portfolio-2",
+      "regex": "^/portfolio\\-2(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/portfolio\\-2(?:/)?$"
+    },
+    {
+      "page": "/portfolio-3",
+      "regex": "^/portfolio\\-3(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/portfolio\\-3(?:/)?$"
+    },
+    {
+      "page": "/portfolio-4",
+      "regex": "^/portfolio\\-4(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/portfolio\\-4(?:/)?$"
+    },
+    {
+      "page": "/portfolio-5",
+      "regex": "^/portfolio\\-5(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/portfolio\\-5(?:/)?$"
+    },
+    {
+      "page": "/privacy-policy",
+      "regex": "^/privacy\\-policy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/privacy\\-policy(?:/)?$"
+    },
+    {
+      "page": "/service",
+      "regex": "^/service(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/service(?:/)?$"
+    },
+    {
+      "page": "/team",
+      "regex": "^/team(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/team(?:/)?$"
+    },
+    {
+      "page": "/temprory-staffing",
+      "regex": "^/temprory\\-staffing(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/temprory\\-staffing(?:/)?$"
+    },
+    {
+      "page": "/terms-and-conditions",
+      "regex": "^/terms\\-and\\-conditions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/terms\\-and\\-conditions(?:/)?$"
+    },
+    {
+      "page": "/testimonials",
+      "regex": "^/testimonials(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/testimonials(?:/)?$"
+    },
+    {
+      "page": "/training",
+      "regex": "^/training(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/training(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

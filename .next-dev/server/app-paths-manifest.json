@@ -1,0 +1,21 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about/page": "app/about/page.js",
+  "/apply-now/page": "app/apply-now/page.js",
+  "/blog/5-effective-ways-to-hire-more-workers/page": "app/blog/5-effective-ways-to-hire-more-workers/page.js",
+  "/blog/does-my-business-need-a-director-of-training/page": "app/blog/does-my-business-need-a-director-of-training/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/blog/recognizing-our-award-winning-team/page": "app/blog/recognizing-our-award-winning-team/page.js",
+  "/blog/what-are-the-2020-staffing-trends-in-usa/page": "app/blog/what-are-the-2020-staffing-trends-in-usa/page.js",
+  "/blog/what-is-the-career-path-to-becoming-an-hr/page": "app/blog/what-is-the-career-path-to-becoming-an-hr/page.js",
+  "/blog/why-paying-a-fair-salary-is-more-important/page": "app/blog/why-paying-a-fair-salary-is-more-important/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/job-openings/page": "app/job-openings/page.js",
+  "/overview/page": "app/overview/page.js",
+  "/page": "app/page.js",
+  "/place-job/page": "app/place-job/page.js",
+  "/privacy-policy/page": "app/privacy-policy/page.js",
+  "/service/page": "app/service/page.js",
+  "/terms-and-conditions/page": "app/terms-and-conditions/page.js"
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/xampp/htdocs/easy-job/app/blog/layout.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport type { ReactNode } from \"react\";\n\nexport const metadata: Metadata = {\n  title: { absolute: \"Blog | Eazy Recruitz\" },\n};\n\nexport default function RouteLayout({ children }: { children: ReactNode }) {\n  return children;\n}"],"names":[],"mappings":";;;;;;AAGO,MAAM,WAAqB;IAChC,OAAO;QAAE,UAAU;IAAuB;AAC5C;AAEe,SAAS,YAAY,EAAE,QAAQ,EAA2B;IACvE,OAAO;AACT","debugId":null}}]
+}

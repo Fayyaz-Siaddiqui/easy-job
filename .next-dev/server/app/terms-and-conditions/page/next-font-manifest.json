@@ -1,0 +1,11 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/app/terms-and-conditions/page": [
+      "static/media/f141b5b7abe57afc-s.p.0de3c900.woff2",
+      "static/media/fed68dff3ca987ed-s.p.6d07efdc.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}

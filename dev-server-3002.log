@@ -1,0 +1,16 @@
+
+> eazyrecruitz@0.1.0 dev
+> next dev --turbopack -p 3002
+
+   ▲ Next.js 15.5.0 (Turbopack)
+   - Local:        http://localhost:3002
+   - Network:      http://192.168.10.88:3002
+
+ ✓ Starting...
+Creating turbopack project { dir: 'C:\\xampp\\htdocs\\easy-job', testMode: true }
+ ✓ Ready in 1277ms
+ ○ Compiling /index-3 ...
+ ✓ Compiled /index-3 in 3.6s
+ GET /index-3 200 in 4087ms
+ GET / 200 in 5099ms
+[?25h

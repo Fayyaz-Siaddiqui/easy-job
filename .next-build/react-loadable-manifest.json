@@ -1,0 +1,53 @@
+{
+  "app\\portfolio-1\\page.tsx -> @/components/elements/PortfolioFilter1": {
+    "id": 8291,
+    "files": [
+      "static/chunks/6162.54a8c274455e1b35.js",
+      "static/chunks/8291.d0343f0e23d6ecc3.js"
+    ]
+  },
+  "app\\portfolio-2\\page.tsx -> @/components/elements/PortfolioFilter2": {
+    "id": 371,
+    "files": [
+      "static/chunks/6162.54a8c274455e1b35.js",
+      "static/chunks/2752.34970062a61c24b6.js"
+    ]
+  },
+  "app\\portfolio-3\\page.tsx -> @/components/elements/PortfolioFilter3": {
+    "id": 3253,
+    "files": [
+      "static/chunks/6162.54a8c274455e1b35.js",
+      "static/chunks/3253.c57bfd78b4484418.js"
+    ]
+  },
+  "app\\portfolio-4\\page.tsx -> @/components/elements/PortfolioFilter4": {
+    "id": 4554,
+    "files": [
+      "static/css/b60c7510b0bb27b3.css",
+      "static/chunks/6162.54a8c274455e1b35.js",
+      "static/chunks/4822-0d160f53680066ce.js",
+      "static/chunks/4554.4df91372159397ee.js"
+    ]
+  },
+  "app\\portfolio-5\\page.tsx -> @/components/elements/PortfolioFilter5": {
+    "id": 7655,
+    "files": [
+      "static/css/b60c7510b0bb27b3.css",
+      "static/chunks/6162.54a8c274455e1b35.js",
+      "static/chunks/4822-0d160f53680066ce.js",
+      "static/chunks/7655.bf7fc6401c0a2fb0.js"
+    ]
+  },
+  "node_modules\\next\\dist\\client\\index.js -> ../pages/_app": {
+    "id": 5139,
+    "files": [
+      "static/chunks/5139.c5e46d26064a85db.js"
+    ]
+  },
+  "node_modules\\next\\dist\\client\\index.js -> ../pages/_error": {
+    "id": 1646,
+    "files": [
+      "static/chunks/1646.9123ee47220ed70b.js"
+    ]
+  }
+}

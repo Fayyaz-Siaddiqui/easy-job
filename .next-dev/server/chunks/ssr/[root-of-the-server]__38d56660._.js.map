@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 31, "column": 0}, "map": {"version":3,"sources":["file:///C:/xampp/htdocs/easy-job/app/blog/5-effective-ways-to-hire-more-workers/page.tsx"],"sourcesContent":["import BlogDetailsPage from \"../../blog-details/page\";\n\nexport default function Page() {\n  return (\n    <BlogDetailsPage\n      title=\"5 Effective Ways to Hire More Workers\"\n      href=\"/blog/5-effective-ways-to-hire-more-workers\"\n    />\n  );\n}\n"],"names":[],"mappings":";;;;;;;;;;;;AAEe,SAAS;IACtB,qBACE,8OAAC;QACC,OAAM;QACN,MAAK;;;;;;AAGX","debugId":null}}]
+}
