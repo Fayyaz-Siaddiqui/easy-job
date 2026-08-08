@@ -62,7 +62,7 @@ export default function Testimonial() {
                                     <span className="designation">Manager, Cypertech</span>
                                 </div>
                                 <div className="text">
-                                    <p>"Their strategic approach transformed our recruitment lifecycle. Candidate quality and response speed surpassed all our internal targets."</p>
+                                    <p>&quot;Their strategic approach transformed our recruitment lifecycle. Candidate quality and response speed surpassed all our internal targets.&quot;</p>
                                 </div>
                             </div>
                         </div>
@@ -78,7 +78,7 @@ export default function Testimonial() {
                                     <span className="designation">VP, Daily News</span>
                                 </div>
                                 <div className="text">
-                                    <p>"Finding executive tech talent was effortless with their network. Highly reliable partner for expanding specialized enterprise teams."</p>
+                                    <p>&quot;Finding executive tech talent was effortless with their network. Highly reliable partner for expanding specialized enterprise teams.&quot;</p>
                                 </div>
                             </div>
                         </div>
@@ -94,7 +94,7 @@ export default function Testimonial() {
                                     <span className="designation">Founder, Furturtatech</span>
                                 </div>
                                 <div className="text">
-                                    <p>"Exceptional professional standards and transparent communication throughout. They truly understand modern corporate hiring needs."</p>
+                                    <p>&quot;Exceptional professional standards and transparent communication throughout. They truly understand modern corporate hiring needs.&quot;</p>
                                 </div>
                             </div>
                         </div>
@@ -110,7 +110,7 @@ export default function Testimonial() {
                                     <span className="designation">Manager, Cypertech</span>
                                 </div>
                                 <div className="text">
-                                    <p>"Their strategic approach transformed our recruitment lifecycle. Candidate quality and response speed surpassed all our internal targets."</p>
+                                    <p>&quot;Their strategic approach transformed our recruitment lifecycle. Candidate quality and response speed surpassed all our internal targets.&quot;</p>
                                 </div>
                             </div>
                         </div>
@@ -126,7 +126,7 @@ export default function Testimonial() {
                                     <span className="designation">VP, Daily News</span>
                                 </div>
                                 <div className="text">
-                                    <p>"Finding executive tech talent was effortless with their network. Highly reliable partner for expanding specialized enterprise teams."</p>
+                                    <p>&quot;Finding executive tech talent was effortless with their network. Highly reliable partner for expanding specialized enterprise teams.&quot;</p>
                                 </div>
                             </div>
                         </div>
@@ -142,7 +142,7 @@ export default function Testimonial() {
                                     <span className="designation">Founder, Furturtatech</span>
                                 </div>
                                 <div className="text">
-                                    <p>"Exceptional professional standards and transparent communication throughout. They truly understand modern corporate hiring needs."</p>
+                                    <p>&quot;Exceptional professional standards and transparent communication throughout. They truly understand modern corporate hiring needs.&quot;</p>
                                 </div>
                             </div>
                         </div>

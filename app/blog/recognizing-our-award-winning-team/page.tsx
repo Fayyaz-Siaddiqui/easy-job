@@ -141,7 +141,7 @@ export default function Page() {
                         <h3>Isaac Herman</h3>
                         <span className="comment-time">May 14, 2020 [11.00am]</span>
                       </div>
-                      <p>Recognizing small daily wins really transformed our team's morale and overall productivity!</p>
+                      <p>Recognizing small daily wins really transformed our team&apos;s morale and overall productivity!</p>
                       <Link href={post.href} className="reply-btn"><i className="flaticon-reply"></i>Reply</Link>
                     </div>
                   </div>
@@ -242,6 +242,5 @@ export default function Page() {
     </Layout>
   )
 }
-
 
 
